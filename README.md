@@ -7,6 +7,7 @@
 Here you will find the main resources and documentation of the project.
 
 #### [⚡📐CAD Case & Electronics design](./documentation/cad)
+#### [👨‍💻💻Code](./documentation/code)
 #### [​📄🧠​Research Fundamentation](./documentation/research)
 #### [📋💲Budget BOM (Bill of materials)](./documentation/bom)
 
